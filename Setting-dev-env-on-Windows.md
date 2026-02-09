@@ -1,6 +1,6 @@
 A few notes on setting rcontroll development environment on Windows after Audrey Bourgois and Théo Boiteux experiences.
 
-This is a draft with a test made on Théo Boiteux's work computer with Windows XX the 9th of February 2026.
+This is a draft with a test made on Théo Boiteux's work computer with Windows 11 pro the 9th of February 2026.
 
 Steps:
 
