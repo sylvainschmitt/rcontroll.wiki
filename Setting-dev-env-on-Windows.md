@@ -7,7 +7,7 @@ Steps:
 1. Install VSC last version (https://code.visualstudio.com/)
 1. Install WSL with Ubuntu (`wsl.exe --install ubuntu`, https://learn.microsoft.com/fr-fr/windows/wsl/install)
 1. Update WSL (`sudo apt-get update`)
-1. Install the following packages in WSL (`sudo apt-get install libudunits2-dev libcurl4-openssl-dev libssl-dev libgdal-dev libgsl-dev libnode-dev libsodium-dev xorg libx11-dev libglu1-mesa-dev libfreetype6-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev cmake`)
+1. Install the following packages in WSL (`sudo apt-get install libudunits2-dev libcurl4-openssl-dev libssl-dev libgdal-dev libgsl-dev libnode-dev libsodium-dev xorg libx11-dev libglu1-mesa-dev libfreetype6-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev libabsl-dev cmake gdb`)
 1. Install R in WSL (`sudo apt-get install r-base`)
 1. Open R in WSL (`R`) and install rcontroll (`install.pacakges("rcontroll")`) 
 1. Install devtools (`install.pacakges("devtools")`) 
