@@ -10,6 +10,7 @@ Steps:
 1. Install the following packages in WSL (`sudo apt-get install libudunits2-dev libcurl4-openssl-dev libssl-dev libgdal-dev libgsl-dev libnode-dev libsodium-dev xorg libx11-dev libglu1-mesa-dev libfreetype6-dev libfontconfig1-dev libharfbuzz-dev libfribidi-dev cmake`)
 1. Install R in WSL (`sudo apt-get install r-base`)
 1. Open R in WSL (`R`) and install rcontroll (`install.pacakges("rcontroll")`) 
+1. Install devtools (`install.pacakges("devtools")`) 
 1. If dependencies are lacking, please fix (**to be tested**)
 1. Open VSC on the Window side and activate the remote toward WSL, which will install necessary dependency on WSL (https://learn.microsoft.com/fr-fr/windows/wsl/tutorials/wsl-vscode)
 1. On VSC in remote with WSL install the following dependencies (**to be listed**)
