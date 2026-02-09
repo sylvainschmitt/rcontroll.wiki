@@ -13,7 +13,7 @@ Steps:
 1. Install devtools (`install.pacakges("devtools")`) 
 1. If dependencies are lacking, please fix (**to be tested**)
 1. Open VSC on the Window side and activate the remote toward WSL, which will install necessary dependency on WSL (https://learn.microsoft.com/fr-fr/windows/wsl/tutorials/wsl-vscode)
-1. On VSC in remote with WSL install the following dependencies (`C/C++, C/C++ Compile Run, C/C++ Extension Pack, Cmake Tools, C/C++ Themes)
+1. On VSC in remote with WSL install the following dependencies (`C/C++, C/C++ Compile Run, C/C++ Extension Pack, Cmake Tools, C/C++ Themes`)
 1. On GitHub make a fork of `sylvainschmitt/rcontroll`
 1. Clone your fork locally in a WSL or VSC terminal (`git clone https://github.com/{user}/rcontroll.git`)
 1. Open the clone in VSC
